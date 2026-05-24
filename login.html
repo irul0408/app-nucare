@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusa Care - Login Driver</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff; /* Sesuai pinggiran desain asli */
+        }
+        /* Kustomisasi shadow untuk card agar persis desain */
+        .card-shadow {
+            box-shadow: 0px 4px 40px rgba(0, 0, 0, 0.03);
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col items-center pt-10 pb-6 relative">
+
+    <div class="flex flex-col items-center justify-center mb-8">
+        <img src="logo.png" alt="Logo Nusa Care" class="w-28 h-28 object-contain mb-2">
+        <h1 class="text-2xl font-extrabold text-[#0a865d] tracking-tight">
+            NUSA CARE
+        </h1>
+    </div>
+
+    <div class="bg-[#F5F7F6] w-[90%] max-w-md rounded-[30px] p-8 card-shadow flex-grow mb-6">
+        
+        <h2 class="text-[22px] font-bold text-gray-900 mb-1">Selamat datang, Driver</h2>
+        <p class="text-sm text-gray-500 mb-8">Silahkan login untuk melanjutkan</p>
+
+        <form action="#" method="POST" onsubmit="event.preventDefault(); window.location.href='beranda.html';">
+            
+            <div class="mb-5">
+                <label class="block text-[11px] font-bold text-gray-700 tracking-wider mb-2">ID DRIVER / NO. HP</label>
+                <div class="flex items-center bg-[#E9EDEB] rounded-xl px-4 py-3.5 focus-within:ring-2 focus-within:ring-[#0a865d] transition-all">
+                    <i class="fa-regular fa-id-badge text-gray-500 text-lg"></i>
+                    <input type="text" placeholder="Masukkan ID atau nomor HP" class="bg-transparent border-none outline-none w-full ml-3 text-sm text-gray-800 placeholder-gray-400">
+                </div>
+            </div>
+
+            <div class="mb-5">
+                <label class="block text-[11px] font-bold text-gray-700 tracking-wider mb-2">PASSWORD</label>
+                <div class="flex items-center bg-[#E9EDEB] rounded-xl px-4 py-3.5 focus-within:ring-2 focus-within:ring-[#0a865d] transition-all">
+                    <i class="fa-solid fa-lock text-gray-500 text-lg"></i>
+                    <input type="password" id="passwordField" placeholder="••••••••" class="bg-transparent border-none outline-none w-full ml-3 text-sm text-gray-800 tracking-widest placeholder-gray-400">
+                    <button type="button" onclick="togglePassword()" class="focus:outline-none ml-2">
+                        <i id="eyeIcon" class="fa-regular fa-eye text-gray-500 text-lg hover:text-gray-700"></i>
+                    </button>
+                </div>
+            </div>
+
+            <div class="flex items-center justify-between mb-8">
+                <label class="relative inline-flex items-center cursor-pointer">
+                    <input type="checkbox" class="sr-only peer">
+                    <div class="w-9 h-5 bg-gray-300 peer-focus:outline-none rounded-full peer peer-checked:after:translate-x-full peer-checked:after:border-white after:content-[''] after:absolute after:top-[2px] after:left-[2px] after:bg-white after:border-gray-300 after:border after:rounded-full after:h-4 after:w-4 after:transition-all peer-checked:bg-[#20836D]"></div>
+                    <span class="ml-2 text-[13px] text-gray-600">Ingat saya</span>
+                </label>
+                
+                <a href="#" class="text-[13px] font-bold text-[#1a7661] hover:underline">Lupa kata sandi?</a>
+            </div>
+
+            <button type="submit" class="w-full bg-[#20836D] text-white font-bold text-[15px] py-3.5 rounded-2xl hover:bg-[#156150] transition-colors shadow-md">
+                Login
+            </button>
+
+        </form>
+    </div>
+
+    <div class="text-center w-full pb-4">
+            <p class="text-sm text-gray-500 mb-3">Kesulitan login?</p>
+            <a href="pusat_bantuan.html" class="inline-flex bg-white border border-gray-100 rounded-full px-6 py-2.5 items-center justify-center mx-auto shadow-sm hover:shadow transition-shadow cursor-pointer">
+                 <i class="fa-solid fa-headset text-[#1a7661] mr-2"></i>
+                 <span class="text-sm font-bold text-[#1a7661]">Hubungi Bantuan</span>
+            </a>
+    </div>
+
+    <script>
+        function togglePassword() {
+            const passwordField = document.getElementById('passwordField');
+            const eyeIcon = document.getElementById('eyeIcon');
+            
+            if (passwordField.type === 'password') {
+                passwordField.type = 'text';
+                eyeIcon.classList.remove('fa-eye');
+                eyeIcon.classList.add('fa-eye-slash');
+            } else {
+                passwordField.type = 'password';
+                eyeIcon.classList.remove('fa-eye-slash');
+                eyeIcon.classList.add('fa-eye');
+            }
+        }
+    </script>
+
+    <script>
+        // Jika user me-refresh halaman login, dia akan dilempar balik ke index.html
+        if (window.performance && performance.getEntriesByType("navigation")[0].type === "reload") {
+            window.location.href = 'index.html';
+        }
+    </script>
+</body>
+</html>

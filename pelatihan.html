@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusa Care - Pelatihan & Sertifikasi</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+        }
+        .card-shadow {
+            box-shadow: 0px 5px 20px rgba(0, 0, 0, 0.03);
+        }
+        /* Custom border merah untuk kartu peringatan */
+        .border-left-danger {
+            border-left: 4px solid #c82424;
+        }
+    </style>
+</head>
+<body class="bg-[#FAFAFA] min-h-screen pb-10 relative">
+
+    <div class="bg-[#4C9A8E] px-6 py-5 flex items-center justify-between sticky top-0 z-50 shadow-sm">
+        <div class="flex items-center">
+            <a href="akun.html" class="mr-4 text-white hover:text-gray-200 transition">
+                <i class="fa-solid fa-arrow-left text-lg"></i>
+            </a>
+            <h1 class="text-white text-[15px] font-bold tracking-wide">Pelatihan & Sertifikasi</h1>
+        </div>
+        <button class="text-white hover:text-gray-200 transition">
+            <i class="fa-solid fa-magnifying-glass text-lg"></i>
+        </button>
+    </div>
+
+    <div class="px-5 pt-6 space-y-8">
+
+        <div class="bg-[#F5F7F6] rounded-[20px] p-5 relative overflow-hidden border border-gray-100">
+            <div class="absolute bottom-0 right-0 w-32 h-32 bg-gray-200/50 transform rotate-45 translate-x-16 translate-y-16"></div>
+            <div class="absolute top-0 right-10 w-16 h-16 bg-gray-200/50 transform -rotate-12 -translate-y-8"></div>
+
+            <div class="relative z-10 flex flex-col">
+                <div class="flex justify-between items-start mb-2">
+                    <p class="text-[9px] font-extrabold text-[#156150] tracking-widest uppercase">Status Pembelajaran</p>
+                </div>
+                
+                <h2 class="text-lg font-black text-gray-900 mb-2 leading-tight pr-10">Penyelamatan Medis Lanjutan</h2>
+                
+                <div class="flex justify-between items-end">
+                    <p class="text-[10px] text-gray-600 font-medium leading-relaxed w-[65%] pr-2">
+                        Selesaikan modul terakhir untuk mendapatkan sertifikasi khusus armada darurat.
+                    </p>
+                    
+                    <div class="w-[30%] text-right flex flex-col items-end">
+                        <div class="flex items-baseline space-x-1 mb-1">
+                            <span class="text-3xl font-black text-[#156150] leading-none">85%</span>
+                        </div>
+                        <p class="text-[8px] font-extrabold text-gray-500 tracking-wider mb-2">Modul 4 dari 5</p>
+                        
+                        <div class="w-full h-1.5 bg-gray-300 rounded-full overflow-hidden">
+                            <div class="h-full bg-[#156150] w-[85%] rounded-full"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[14px] font-extrabold text-gray-900 mb-4 tracking-tight">Sertifikasi Aktif</h3>
+            
+            <div class="grid grid-cols-2 gap-4">
+                
+                <div class="bg-white rounded-[16px] p-4 card-shadow border border-gray-50">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-8 h-8 rounded-full bg-[#EAF5ED] flex items-center justify-center">
+                            <div class="relative flex items-center justify-center">
+                                <i class="fa-solid fa-shield text-[#20836D] text-[18px]"></i>
+                                <i class="fa-solid fa-shield text-white absolute text-[12px] mt-[1px]"></i>
+                                <i class="fa-solid fa-plus text-[#20836D] absolute text-[8px] mt-[1px]"></i>
+                            </div>
+                        </div>
+                        <span class="bg-[#D1E7DD] text-[#146c43] text-[8px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider">VALID</span>
+                    </div>
+                    <h4 class="text-[11px] font-bold text-gray-900 mb-1 leading-snug">Bantuan Hidup Dasar (BHD)</h4>
+                    <p class="text-[9px] text-gray-500 font-medium">Berakhir: 12 Des 2025</p>
+                </div>
+
+                <div class="bg-white rounded-[16px] p-4 card-shadow border border-gray-50 border-left-danger relative overflow-hidden">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-8 h-8 rounded-full bg-[#F8D7DA] flex items-center justify-center text-[#c82424]">
+                            <i class="fa-solid fa-car-rear text-[15px]"></i>
+                        </div>
+                        <div class="relative">
+                            <span class="bg-[#F8D7DA] text-[#c82424] text-[8px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider pr-4">SEGERA BERAKHIR</span>
+                            <i class="fa-solid fa-triangle-exclamation absolute -top-1.5 -right-1.5 text-[#c82424] text-xs bg-white rounded-full"></i>
+                        </div>
+                    </div>
+                    <h4 class="text-[11px] font-bold text-gray-900 mb-1 leading-snug">Mengemudi Defensif</h4>
+                    <p class="text-[9px] text-gray-500 font-medium">Berakhir: 15 Okt 2024</p>
+                </div>
+
+                <div class="bg-white rounded-[16px] p-4 card-shadow border border-gray-50">
+                    <div class="flex justify-between items-start mb-4">
+                        <div class="w-8 h-8 rounded-full bg-[#EAF5ED] flex items-center justify-center">
+                            <div class="relative flex items-center justify-center">
+                                <i class="fa-solid fa-shield text-[#20836D] text-[18px]"></i>
+                                <i class="fa-solid fa-shield text-white absolute text-[12px] mt-[1px]"></i>
+                                <i class="fa-solid fa-check text-[#20836D] absolute text-[8px] mt-[1px]"></i>
+                            </div>
+                        </div>
+                        <span class="bg-[#D1E7DD] text-[#146c43] text-[8px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider">VALID</span>
+                    </div>
+                    <h4 class="text-[11px] font-bold text-gray-900 mb-1 leading-snug">Protokol Keamanan Pasien</h4>
+                    <p class="text-[9px] text-gray-500 font-medium">Berakhir: 28 Jan 2026</p>
+                </div>
+
+            </div>
+        </div>
+
+        <div>
+            <h3 class="text-[14px] font-extrabold text-gray-900 mb-4 tracking-tight">Pelatihan Tersedia</h3>
+            
+            <div class="flex flex-col space-y-4">
+                
+                <div class="bg-[#F5F7F6] rounded-[20px] p-3 flex flex-col md:flex-row border border-gray-100">
+                    <div class="w-full h-32 md:w-32 md:h-auto rounded-[12px] overflow-hidden mb-3 md:mb-0 md:mr-4 flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1516549655169-df83a0774514?w=400&h=300&fit=crop" alt="Peralatan Medis" class="w-full h-full object-cover">
+                    </div>
+                    <div class="flex flex-col justify-center flex-1">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="bg-[#D1E7DD] text-[#146c43] text-[8px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider">MEDIS</span>
+                            <span class="text-[9px] text-gray-500 font-bold">• 4 Jam Belajar</span>
+                        </div>
+                        <h4 class="text-[13px] font-bold text-gray-900 mb-1.5 leading-snug">Penanganan Peralatan Medis</h4>
+                        <p class="text-[10px] text-gray-600 font-medium leading-relaxed mb-3 pr-2">
+                            Pelajari cara pengoperasian ventilator portabel dan monitor jantung selama transit darurat.
+                        </p>
+                        <div>
+                            <button class="bg-[#4C9A8E] text-white text-[10px] font-bold px-4 py-2 rounded-full hover:bg-[#3b8377] transition shadow-sm">
+                                Ikuti Pelatihan
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-[#F5F7F6] rounded-[20px] p-3 flex flex-col-reverse md:flex-row border border-gray-100">
+                    <div class="flex flex-col justify-center flex-1 pt-3 md:pt-0 md:pr-4">
+                        <div class="flex items-center space-x-2 mb-2">
+                            <span class="bg-[#F8D7DA] text-[#842029] text-[8px] font-extrabold px-2 py-0.5 rounded uppercase tracking-wider">OPERASIONAL</span>
+                            <span class="text-[9px] text-gray-500 font-bold">• 2 Jam Belajar</span>
+                        </div>
+                        <h4 class="text-[13px] font-bold text-gray-900 mb-1.5 leading-snug">Protokol Kebersihan Armada</h4>
+                        <p class="text-[10px] text-gray-600 font-medium leading-relaxed mb-3 pr-2">
+                            Standar sanitasi tingkat rumah sakit untuk menjaga keamanan pengemudi dan penumpang.
+                        </p>
+                        <div>
+                            <button class="bg-white text-[#156150] border border-gray-200 text-[10px] font-bold px-4 py-2 rounded-full hover:bg-gray-50 transition shadow-sm">
+                                Ikuti Pelatihan
+                            </button>
+                        </div>
+                    </div>
+                    <div class="w-full h-32 md:w-32 md:h-auto rounded-[12px] overflow-hidden flex-shrink-0">
+                        <img src="https://images.unsplash.com/photo-1614064641913-a520faff3f21?w=400&h=300&fit=crop" alt="Kebersihan" class="w-full h-full object-cover">
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>

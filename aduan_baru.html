@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nusa Care - Aduan Baru</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: #ffffff;
+        }
+        .card-shadow {
+            box-shadow: 0px 10px 40px rgba(0, 0, 0, 0.04);
+        }
+    </style>
+</head>
+<body class="bg-white min-h-screen relative pb-10">
+
+    <div class="bg-[#20836D] px-6 py-5 flex items-center sticky top-0 z-50 shadow-sm">
+        <a href="aduan.html" class="mr-4 text-white hover:text-gray-200 transition">
+            <i class="fa-solid fa-arrow-left text-lg"></i>
+        </a>
+        <h1 class="text-white text-[15px] font-bold tracking-wide">Aduan</h1>
+    </div>
+
+    <div class="px-6 pt-6">
+        
+        <div class="mb-8">
+            <p class="text-[9px] font-black text-[#20836D] tracking-widest uppercase mb-1">LAPORAN KENDALA</p>
+            <h2 class="text-[28px] font-black text-gray-900 leading-tight mb-3 tracking-tight">Aduan Baru</h2>
+            <p class="text-[12px] text-gray-600 leading-relaxed font-medium pr-2">
+                Laporkan kendala selama perjalanan saat menjemput atau mengantarkan pasien agar Driver terdekat dapat segera memberikan bantuan dan koordinasi.
+            </p>
+        </div>
+
+        <div class="bg-white rounded-[24px] p-6 card-shadow border border-gray-100">
+            
+            <div class="mb-6">
+                <label class="block text-[13px] font-bold text-gray-900 mb-3">Deskripsi Kejadian</label>
+                <textarea 
+                    rows="5" 
+                    placeholder="Jelaskan detail permasalahan secara rinci..." 
+                    class="w-full bg-[#EAECEC] rounded-[16px] p-4 text-[13px] text-gray-800 placeholder-gray-400 border-none outline-none focus:ring-2 focus:ring-[#20836D] transition-all resize-none font-medium"
+                ></textarea>
+            </div>
+
+            <div class="mb-8">
+                <label class="block text-[13px] font-bold text-gray-900 mb-3">Lampiran Foto</label>
+                
+                <button type="button" class="w-full bg-[#F5F7F6] border-2 border-dashed border-gray-300 rounded-[20px] p-6 flex flex-col items-center justify-center hover:bg-[#eef2f0] transition-colors cursor-pointer focus:outline-none focus:ring-2 focus:ring-[#20836D] focus:ring-offset-2">
+                    <div class="w-10 h-10 bg-[#EAF5ED] rounded-xl flex items-center justify-center text-[#20836D] mb-3">
+                        <i class="fa-solid fa-camera-retro text-lg"></i>
+                    </div>
+                    <p class="text-[12px] font-extrabold text-[#20836D] mb-1">Unggah Foto Bukti</p>
+                    <p class="text-[10px] font-medium text-gray-500">PNG, JPG (Maks. 5MB)</p>
+                </button>
+            </div>
+
+            <button onclick="window.location.href='aduan.html'" class="w-full bg-[#20836D] text-white font-bold text-[14px] py-4 rounded-[16px] shadow-lg shadow-[#20836D]/30 flex justify-center items-center space-x-2 hover:bg-[#156150] hover:shadow-xl transition-all active:scale-[0.98]">
+                <span>Kirim Aduan</span>
+                <i class="fa-regular fa-paper-plane text-sm"></i>
+            </button>
+
+        </div>
+
+    </div>
+
+</body>
+</html>
