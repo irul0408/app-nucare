@@ -22,6 +22,8 @@ import TentangKami from './pages/TentangKami'
 import Privasi from './pages/Privasi'
 import Bantuan from './pages/Bantuan'
 import CariPelatihan from './pages/CariPelatihan'
+import DataKendaraan from './pages/DataKendaraan'
+import BiodataDriver from './pages/BiodataDriver'
 import BottomNav from './components/BottomNav'
 
 // Halaman utama yang memiliki bottom nav
@@ -103,6 +105,8 @@ const AnimatedRoutes = () => {
         <Route path="/privasi" element={<AnimatedPage><Privasi /></AnimatedPage>} />
         <Route path="/bantuan" element={<AnimatedPage><Bantuan /></AnimatedPage>} />
         <Route path="/cari-pelatihan" element={<AnimatedPage><CariPelatihan /></AnimatedPage>} />
+        <Route path="/data-kendaraan" element={<AnimatedPage><DataKendaraan /></AnimatedPage>} />
+        <Route path="/biodata-driver" element={<AnimatedPage><BiodataDriver /></AnimatedPage>} />
       </Routes>
     </AnimatePresence>
   );

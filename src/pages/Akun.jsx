@@ -29,18 +29,30 @@ const Akun = () => {
         
         {/* Profile Info */}
         <div className="relative mb-4">
-          <div className="w-[110px] h-[110px] rounded-full border-[3px] border-[#20836D] p-1">
+          <div className="w-[110px] h-[110px] rounded-full border-[3px] border-[#20836D] p-1 relative">
             <img src="https://randomuser.me/api/portraits/men/60.jpg" alt="Profile" className="w-full h-full rounded-full object-cover" />
+            <div className="absolute -bottom-1.5 left-1/2 -translate-x-1/2 bg-[#d34037] px-2 py-0.5 rounded-[4px] flex items-center justify-center whitespace-nowrap z-10 border-[1.5px] border-white">
+              <span className="text-white text-[7px] font-bold uppercase tracking-wide">Mitra Setia</span>
+            </div>
           </div>
-          <div className="absolute bottom-0 right-1 w-8 h-8 bg-[#20836D] rounded-full border-[3px] border-white flex items-center justify-center shadow-sm">
-            <i className="fa-solid fa-check text-white text-[11px]"></i>
+          <div className="absolute bottom-0 -right-1 w-7 h-7 bg-[#20836D] rounded-full border-[2px] border-white flex items-center justify-center shadow-sm z-10">
+            <i className="fa-solid fa-check text-white text-[10px]"></i>
           </div>
         </div>
         <h2 className="text-[24px] font-extrabold text-[#111] mb-1">Andre R.H</h2>
-        <p className="text-[13px] text-gray-500 mb-8">Mitra Pengemudi Senior</p>
+        <p className="text-[13px] text-[#666] mb-3">Mitra Pengemudi Senior</p>
+        
+        <div className="flex flex-col items-center gap-2 mb-8">
+          <div className="bg-[#b4e6b5] px-4 py-1.5 rounded-full text-[#1b5e20] text-[10px] font-bold tracking-wider uppercase">
+            Status: Online
+          </div>
+          <div className="bg-[#409b8a] px-4 py-1.5 rounded-full text-white text-[10px] font-bold tracking-wider flex items-center gap-1.5 uppercase">
+            <i className="fa-solid fa-shield-halved text-[10px]"></i> Tersertifikasi
+          </div>
+        </div>
 
         {/* Level Section */}
-        <div className="w-full mb-8">
+        <div className="w-full mb-6">
           <h3 className="text-[15px] font-extrabold text-[#111] mb-4">Tingkatkan Level Anda</h3>
           <div className="w-full rounded-[20px] bg-gradient-to-r from-[#cba646] via-[#dfc469] to-[#c09935] p-6 relative overflow-hidden shadow-[0_8px_20px_rgba(203,166,70,0.3)]">
             
@@ -62,6 +74,24 @@ const Akun = () => {
               </div>
             </div>
           </div>
+        </div>
+
+        {/* Action Buttons */}
+        <div className="w-full mb-8 flex flex-col gap-3">
+          <button onClick={() => navigate('/biodata-driver')} className="w-full bg-[#409b8a] rounded-[14px] p-4 flex items-center justify-between shadow-sm focus:outline-none">
+            <div className="flex items-center gap-4">
+              <i className="fa-regular fa-user text-white text-[16px]"></i>
+              <span className="text-white text-[14px] font-semibold">Biodata Lengkap</span>
+            </div>
+            <i className="fa-solid fa-chevron-right text-white text-[14px]"></i>
+          </button>
+          <button onClick={() => navigate('/data-kendaraan')} className="w-full bg-[#409b8a] rounded-[14px] p-4 flex items-center justify-between shadow-sm focus:outline-none">
+            <div className="flex items-center gap-4">
+              <i className="fa-solid fa-car text-white text-[16px]"></i>
+              <span className="text-white text-[14px] font-semibold">Data Kendaraan</span>
+            </div>
+            <i className="fa-solid fa-chevron-right text-white text-[14px]"></i>
+          </button>
         </div>
 
         {/* Menu List */}
